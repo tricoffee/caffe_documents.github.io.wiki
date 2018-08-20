@@ -1,5 +1,5 @@
 Welcome to the caffe_documents.github.io wiki!
-# 解决Miscosoft catte-master（https://github.com/Microsoft/caffe或者https://github.com/tricoffee/caffe）不支持py3的问题
+# 解决Miscosoft caffe-master（https://github.com/Microsoft/caffe或者https://github.com/tricoffee/caffe）不支持py3的问题
 Microsoft caffe-master仅支持py2.7，但是我们已经安装了Anconda 4.5.9(python 3.6.5)。所以我们可以在Anaconda中创建py27环境，并在该环境下运行pycaffe接口。
 
 conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/ 
